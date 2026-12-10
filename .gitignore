@@ -53,3 +53,13 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Editor / tooling
+compile_commands.json
+.cache/
+
+# Build output
+build/
+
+# macOS
+.DS_Store
